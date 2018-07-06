@@ -29,9 +29,11 @@ This is all done in 32-bit float precision.
 Finally, the time is rounded **down** to 3 decimal points to be displayed.
 
 ### Example (10 second level)
-* initial timer value: 10 * 65536 = 655360
+
+initial timer value: 10 * 65536 = 655360
 
 | frame | timer value | clear time calculation | max adjusted clear time | min. adjusted clear time |
+| -- | -- | -- | -- | -- |
 | 1 | 655360 - 1 * 1092 = **654268** | (1 * 1092) / 65520 = 0.0166.. | **0.016** | that - 0.0166.. = **0.000** |
 | 16 | 655360 - 16 * 1092 = **637888** | (16 * 1092) / 65520 = 0.2666.. | **0.026** | 0.2666.. - 0.0166.. = **0.250** |
 | 599 | 655360 - 600 * 1092 = **1252** | (599 * 1092) / 65520 = 9.9833.. | **9.983** | 9.9833. - 0.0166.. = **9.966** |
